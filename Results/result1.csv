@@ -1,0 +1,5 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1770035075438,738,HTTP Request1,200,OK,Thread Group 1-1,text,true,,4757,119,1,1,https://www.blazedemo.com/,723,0,341
+1770035076178,331,HTTP Request2,200,OK,Thread Group 1-1,text,true,,4757,119,1,1,https://www.blazedemo.com/,328,0,0
+1770035076510,347,HTTP Request3,200,OK,Thread Group 1-1,text,true,,4761,119,1,1,https://www.blazedemo.com/,341,0,0
+1770035076858,359,HTTP Request4,200,OK,Thread Group 1-1,text,true,,4761,119,1,1,https://www.blazedemo.com/,355,0,0
